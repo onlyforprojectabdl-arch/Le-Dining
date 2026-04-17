@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luxury European Dining</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #0b0b0b;
+    color: #fff;
+    scroll-behavior: smooth;
+}
+
+/* NAVBAR */
+nav {
+    position: sticky;
+    top: 0;
+    background: rgba(0,0,0,0.7);
+    backdrop-filter: blur(10px);
+    padding: 20px 60px;
+    display: flex;
+    justify-content: space-between;
+    z-index: 1000;
+}
+
+nav h1 {
+    font-family: 'Playfair Display', serif;
+    color: gold;
+}
+
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    position: relative;
+}
+
+nav a::after {
+    content: "";
+    width: 0;
+    height: 2px;
+    background: gold;
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    transition: 0.3s;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background: url('https://images.unsplash.com/photo-1544025162-d76694265947') center/cover fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.hero h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 60px;
+}
+
+.hero p {
+    margin: 20px 0;
+}
+
+.btn {
+    padding: 12px 30px;
+    border: 1px solid gold;
+    color: gold;
+    background: transparent;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: gold;
+    color: black;
+    transform: scale(1.05);
+    box-shadow: 0 0 15px gold;
+}
+
+/* PARALLAX SECTION */
+.parallax {
+    height: 400px;
+    background: url('https://images.unsplash.com/photo-1555992336-03a23c7b20ee') center/cover fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.parallax h2 {
+    font-size: 40px;
+    font-family: 'Playfair Display', serif;
+}
+
+/* SECTION */
+section {
+    padding: 80px 60px;
+}
+
+/* MENU */
+.menu {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+    padding: 20px;
+    border-radius: 10px;
+    transition: 0.4s;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 10px 30px rgba(255,215,0,0.3);
+}
+
+.price {
+    color: gold;
+    margin-top: 10px;
+}
+
+/* CHEF */
+.chefs {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.chef {
+    flex: 1;
+    text-align: center;
+}
+
+.chef img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* ABOUT */
+.about {
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #000;
+}
+
+footer i {
+    margin: 10px;
+    color: gold;
+    cursor: pointer;
+}
+
+/* SCROLL ANIMATION */
+.hidden {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: 1s;
+}
+
+.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* RESPONSIVE */
+@media(max-width: 768px){
+    .hero h2 {
+        font-size: 40px;
+    }
+
+    nav {
+        padding: 20px;
+    }
+
+    section {
+        padding: 60px 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <h1>Élite Dining</h1>
+    <div>
+        <a href="#" target="_blank">Home</a>
+        <a href="#" target="_blank">Menu</a>
+        <a href="#" target="_blank">Chef</a>
+        <a href="#" target="_blank">Contact</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-content">
+        <h2>Exquisite European Cuisine</h2>
+        <p>Where luxury meets perfection</p>
+        <button class="btn">Reserve Now</button>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about hidden">
+    <h2>Luxury Dining Experience</h2>
+    <p>
+        Indulge in a world of refined taste, where every dish is crafted with precision,
+        passion, and the finest ingredients sourced across Europe. Our ambiance,
+        service, and culinary artistry redefine what it means to dine in elegance.
+    </p>
+</section>
+
+<!-- PARALLAX -->
+<div class="parallax">
+    <h2>Timeless Elegance</h2>
+</div>
+
+<!-- MENU -->
+<section>
+    <h2>Signature Menu</h2>
+    <div class="menu">
+        <div class="card hidden">
+            <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092">
+            <h3>Wagyu Steak</h3>
+            <p>Premium Japanese Wagyu grilled to perfection</p>
+            <div class="price">$250</div>
+        </div>
+
+        <div class="card hidden">
+            <img src="D:\BAGAS\VISUAL STUDIO bagas\VIEW\pasta.jpg">
+            <h3>Truffle Pasta</h3>
+            <p>Handmade pasta with black truffle essence</p>
+            <div class="price">$180</div>
+        </div>
+
+        <div class="card hidden">
+            <img src="D:\BAGAS\VISUAL STUDIO bagas\VIEW\foiei grass.jpg">
+            <h3>Foie Gras</h3>
+            <p>Delicate French foie gras with fig reduction</p>
+            <div class="price">$220</div>
+        </div>
+    </div>
+</section>
+
+<!-- PARALLAX -->
+<div class="parallax" style="background-image:url('https://images.unsplash.com/photo-1504674900247-0877df9cc836')">
+    <h2>Crafted by Masters</h2>
+</div>
+
+<!-- CHEFS -->
+<section>
+    <h2>Our Chefs</h2>
+    <div class="chefs">
+        <div class="chef hidden">
+            <img src="D:\BAGAS\VISUAL STUDIO bagas\VIEW\NTO.jpeg">
+            <h3>Riswanto</h3>
+            <p>Master of French Cuisine</p>
+        </div>
+
+        <div class="chef hidden">
+            <img src="D:\BAGAS\VISUAL STUDIO bagas\VIEW\GUZ.jpeg">
+            <h3>Bagas</h3>
+            <p>Italian Culinary Expert</p>
+        </div>
+
+        <div class="chef hidden">
+            <img src="D:\BAGAS\VISUAL STUDIO bagas\VIEW\OCKAT.jpeg">
+            <h3>Ockta</h3>
+            <p>Modern European Innovator</p>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Élite Dining</p>
+    <div>
+        
+    </div>
+</footer>
+
+<script>
+// SCROLL REVEAL
+const hiddenElements = document.querySelectorAll('.hidden');
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if(entry.isIntersecting){
+            entry.target.classList.add('show');
+        }
+    });
+});
+
+hiddenElements.forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
